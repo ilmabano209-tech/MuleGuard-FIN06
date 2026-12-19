@@ -1,0 +1,55 @@
+account_id,incoming_count,outgoing_count,risk_score,risk_category,reason_codes
+X003,5,2,90,High Risk,"Rapid Incoming Transactions, Rapid Fund Movement, Circular Transaction Loop"
+X004,5,2,90,High Risk,"Rapid Incoming Transactions, Rapid Fund Movement, Circular Transaction Loop"
+X001,5,2,90,High Risk,"Rapid Incoming Transactions, Rapid Fund Movement, Circular Transaction Loop"
+X002,5,2,90,High Risk,"Rapid Incoming Transactions, Rapid Fund Movement, Circular Transaction Loop"
+X006,5,2,90,High Risk,"Rapid Incoming Transactions, Rapid Fund Movement, Circular Transaction Loop"
+X005,5,2,90,High Risk,"Rapid Incoming Transactions, Rapid Fund Movement, Circular Transaction Loop"
+A016,8,7,45,Medium Risk,"Circular Transaction Loop, High Transaction Activity"
+A025,5,7,45,Medium Risk,"Circular Transaction Loop, High Transaction Activity"
+A017,2,12,45,Medium Risk,"Circular Transaction Loop, High Transaction Activity"
+A036,4,10,45,Medium Risk,"Circular Transaction Loop, High Transaction Activity"
+A028,6,4,45,Medium Risk,"Circular Transaction Loop, High Transaction Activity"
+A029,5,5,45,Medium Risk,"Circular Transaction Loop, High Transaction Activity"
+A035,5,6,45,Medium Risk,"Circular Transaction Loop, High Transaction Activity"
+A038,3,7,45,Medium Risk,"Circular Transaction Loop, High Transaction Activity"
+A030,4,8,45,Medium Risk,"Circular Transaction Loop, High Transaction Activity"
+A010,2,9,45,Medium Risk,"Circular Transaction Loop, High Transaction Activity"
+A008,7,6,45,Medium Risk,"Circular Transaction Loop, High Transaction Activity"
+A018,5,10,45,Medium Risk,"Circular Transaction Loop, High Transaction Activity"
+A015,6,5,45,Medium Risk,"Circular Transaction Loop, High Transaction Activity"
+A007,3,7,45,Medium Risk,"Circular Transaction Loop, High Transaction Activity"
+A006,2,6,35,Medium Risk,Circular Transaction Loop
+A005,4,5,35,Medium Risk,Circular Transaction Loop
+A037,6,2,35,Medium Risk,Circular Transaction Loop
+A032,2,6,35,Medium Risk,Circular Transaction Loop
+A021,4,3,35,Medium Risk,Circular Transaction Loop
+A022,4,5,35,Medium Risk,Circular Transaction Loop
+A011,1,6,35,Medium Risk,Circular Transaction Loop
+A013,4,2,35,Medium Risk,Circular Transaction Loop
+A014,3,3,35,Medium Risk,Circular Transaction Loop
+A020,4,4,35,Medium Risk,Circular Transaction Loop
+A009,5,3,35,Medium Risk,Circular Transaction Loop
+A004,4,3,35,Medium Risk,Circular Transaction Loop
+A001,5,4,35,Medium Risk,Circular Transaction Loop
+A002,3,3,35,Medium Risk,Circular Transaction Loop
+A003,2,2,35,Medium Risk,Circular Transaction Loop
+A023,1,3,35,Medium Risk,Circular Transaction Loop
+A027,6,3,35,Medium Risk,Circular Transaction Loop
+A026,4,4,35,Medium Risk,Circular Transaction Loop
+A031,3,4,35,Medium Risk,Circular Transaction Loop
+A024,2,3,35,Medium Risk,Circular Transaction Loop
+A033,5,4,35,Medium Risk,Circular Transaction Loop
+A034,3,4,35,Medium Risk,Circular Transaction Loop
+A039,2,7,35,Medium Risk,Circular Transaction Loop
+A040,2,5,35,Medium Risk,Circular Transaction Loop
+A019,3,1,0,Low Risk,No Major Suspicious Pattern
+A012,1,0,0,Low Risk,No Major Suspicious Pattern
+M006,3,0,0,Low Risk,No Major Suspicious Pattern
+M005,8,0,0,Low Risk,No Major Suspicious Pattern
+M004,1,0,0,Low Risk,No Major Suspicious Pattern
+M003,4,0,0,Low Risk,No Major Suspicious Pattern
+M002,3,0,0,Low Risk,No Major Suspicious Pattern
+M001,2,0,0,Low Risk,No Major Suspicious Pattern
+M007,7,0,0,Low Risk,No Major Suspicious Pattern
+M008,2,0,0,Low Risk,No Major Suspicious Pattern
