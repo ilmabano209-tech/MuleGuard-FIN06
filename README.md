@@ -3,7 +3,7 @@
 **Hackday 2.0 | FinTech for Social Good (Challenge ID: FIN06)**
 
 ## 🌐 Live Deployed Application
-   # Open Live MuleGuard Web App :https://mule-guard-6a7537cc.base44.app
+   # Open Live MuleGuard Web App : https://evasive-mule-guard-flow.base44.app
 
 ## 📌 Overview
 **MuleGuard** detects cross-bank money-mule networks using graph cycle analysis and explainable weighted risk scoring without relying on real PII.
